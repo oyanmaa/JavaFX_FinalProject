@@ -22,7 +22,7 @@
          <children>
             <ImageView fitHeight="48.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../../../../../../../FinalProject/src/main/resources/com/example/finalproject/img/icon.png" />
+                  <Image url="@img/icon.png" />
                </image>
             </ImageView>
          </children>

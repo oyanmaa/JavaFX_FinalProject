@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.controlsfx.control.ToggleSwitch?>
+
+<VBox prefHeight="526.0" prefWidth="560.0" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject_test.HelloController">
+   <children>
+      <HBox alignment="CENTER" prefHeight="38.0" prefWidth="327.0" style="-fx-border-width: 0 0 2 0; -fx-background-color: #F6E8E5; -fx-border-color: #c77987;">
+         <children>
+            <Label fx:id="userNameLabel" prefHeight="36.0" prefWidth="157.0" text="Username :" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+            </Label>
+            <Region prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
+            <Label fx:id="statusLabel" prefHeight="36.0" prefWidth="133.0" text="Connection Status" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </Label>
+         </children>
+      </HBox>
+      <VBox alignment="CENTER" prefHeight="63.0" prefWidth="226.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="33.0" prefWidth="228.0" text="Volume Control" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox alignment="CENTER" prefHeight="356.0" prefWidth="186.0" spacing="30.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="50.0" prefWidth="360.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;">
+               <children>
+                  <Label prefHeight="35.0" prefWidth="120.0" text="BGM" textFill="#c77987">
+                     <font>
+                        <Font name="Consolas Bold" size="22.0" />
+                     </font>
+                  </Label>
+                  <Region prefHeight="37.0" HBox.hgrow="ALWAYS" />
+                  <ToggleSwitch fx:id="bgmSwitch" prefHeight="35.0" prefWidth="104.0">
+                     <font>
+                        <Font name="Consolas Bold" size="18.0" />
+                     </font>
+                  </ToggleSwitch>
+               </children>
+               <padding>
+                  <Insets left="20.0" right="20.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets left="100.0" right="100.0" />
+               </VBox.margin>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="50.0" prefWidth="360.0" spacing="12.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;">
+               <children>
+                  <Label prefHeight="35.0" prefWidth="96.0" text="Volume" textFill="#c77987">
+                     <font>
+                        <Font name="Consolas Bold" size="22.0" />
+                     </font>
+                  </Label>
+                  <Slider fx:id="bgmSwitch" max="1.0" prefHeight="14.0" prefWidth="190.0" value="0.2" HBox.hgrow="ALWAYS" />
+               </children>
+               <padding>
+                  <Insets left="20.0" right="20.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets left="100.0" right="100.0" />
+               </VBox.margin>
+            </HBox>
+            <Label fx:id="backLabel" alignment="CENTER" prefHeight="42.0" prefWidth="319.0" style="-fx-background-color: #ff9ca0; -fx-background-radius: 5px; -fx-cursor: hand;" text="Back" textFill="#fff6f6">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+</VBox>
