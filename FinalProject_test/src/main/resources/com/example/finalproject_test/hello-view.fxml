@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="526.0" prefWidth="560.0" spacing="20.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="CENTER" prefHeight="38.0" prefWidth="327.0" style="-fx-border-width: 0 0 2 0; -fx-background-color: #F6E8E5; -fx-border-color: #c77987;">
+         <children>
+            <Label fx:id="statusLabel" prefHeight="36.0" prefWidth="157.0" text="Username :" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+            </Label>
+            <Region prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
+            <Label fx:id="statusLabel1" prefHeight="36.0" prefWidth="133.0" text="Connection Status" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </Label>
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin></HBox>
+      <VBox alignment="CENTER" prefHeight="63.0" prefWidth="226.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="33.0" prefWidth="228.0" text=" Vtube Studio" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="31.0" prefWidth="252.0" text="Plugin" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox alignment="CENTER" prefHeight="356.0" prefWidth="186.0" spacing="30.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="44.0" prefWidth="230.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;" text="Emotion" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="44.0" prefWidth="230.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;" text="Clothes" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="44.0" prefWidth="230.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;" text="Accesories" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="44.0" prefWidth="230.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;" text="Settings" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="44.0" prefWidth="230.0" style="-fx-background-color: #ff9ca0; -fx-background-radius: 5px;" text="Logout" textFill="#fff6f6">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+</VBox>
