@@ -32,8 +32,8 @@ steam版のVtube StadioをJavaFX側で操作、管理できるようにする。
 ## 検証
 Vtube StadioとJavaFXの両方を立ち上げて確認する
 ## 外部リンク
-[Vtube Stadioとは](https://denchisoft.com/)
-[お借りしたBGMサイト](https://fai-music.com/contents/021)
+- [Vtube Stadioとは](https://denchisoft.com/)
+- お借りしたBGMサイト　[ふぁいの音楽置き場](https://fai-music.com/contents/021)
 ## ディレクトリ構成 (Directory Structure)
 
 ```text
