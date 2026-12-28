@@ -1,0 +1,37 @@
+/* トグルスイッチ全体のサイズ・余白 */
+.toggle-switch {
+    -fx-text-fill: #c77987;
+}
+
+/* OFF時の背景（レール部分） */
+.toggle-switch .thumb-area {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15px;
+    -fx-border-color: #c77987;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-pref-width: 44px;
+    -fx-pref-height: 24px;
+}
+
+/* ON時の背景（レール部分） */
+.toggle-switch:selected .thumb-area {
+    -fx-background-color:  #ff9ca0;
+    -fx-border-color: #c77987;
+}
+
+/* スライドする丸いつまみ */
+.toggle-switch .thumb {
+    -fx-background-color: #F6E8E5;
+    -fx-background-radius: 50%;
+    -fx-border-color: #c77987;
+    -fx-border-width: 2px;
+    -fx-pref-width: 18px;
+    -fx-pref-height: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 3, 0, 0, 1);
+}
+
+/* マウスを乗せた時 */
+.toggle-switch:hover .thumb-area {
+    -fx-cursor: hand;
+}

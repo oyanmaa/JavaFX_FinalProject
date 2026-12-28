@@ -72,5 +72,6 @@ public class Clothes_AccessoriesController extends BaseController {
     @FXML
     private void onBackClick(ActionEvent event) {
         SceneManager.backToPrevious(event, this.vtsClient);
+
     }
 }

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="543.0" prefWidth="560.0" spacing="20.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="CENTER" prefHeight="38.0" prefWidth="327.0" style="-fx-border-width: 0 0 2 0; -fx-background-color: #F6E8E5; -fx-border-color: #c77987;">
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+         <children>
+            <ImageView fitHeight="48.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../../../FinalProject/src/main/resources/com/example/finalproject/img/icon.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+      <VBox alignment="CENTER" prefHeight="63.0" prefWidth="226.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="33.0" prefWidth="228.0" text=" Vtube Studio" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="31.0" prefWidth="252.0" text="Plugin" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox alignment="CENTER" prefHeight="356.0" prefWidth="353.0" spacing="30.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 10px;">
+         <children>
+            <Label alignment="CENTER" prefHeight="31.0" prefWidth="252.0" text="Login" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+            <VBox prefHeight="25.0" prefWidth="403.0">
+               <children>
+                  <Label text="Username:" textFill="#c77987">
+                     <VBox.margin>
+                        <Insets left="90.0" />
+                     </VBox.margin>
+                     <font>
+                        <Font name="Consolas Bold" size="15.0" />
+                     </font>
+                  </Label>
+                  <TextField prefHeight="25.0" prefWidth="211.0" style="-fx-background-color: #F6E8E5; -fx-border-color: #c77987; -fx-border-width: 0 0 2 0;">
+                     <VBox.margin>
+                        <Insets left="90.0" right="90.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+            <VBox prefHeight="0.0" prefWidth="560.0">
+               <children>
+                  <Label text="Password:" textFill="#c77987">
+                     <font>
+                        <Font name="Consolas Bold" size="15.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="90.0" />
+                     </VBox.margin>
+                  </Label>
+                  <PasswordField style="-fx-background-color: #F6E8E5; -fx-border-color: #c77987; -fx-border-width: 0 0 2 0;">
+                     <VBox.margin>
+                        <Insets left="90.0" right="90.0" />
+                     </VBox.margin>
+                  </PasswordField>
+                  <CheckBox mnemonicParsing="false" style="-fx-background-color: #F6E8E5;" text="Select Save password" textFill="#c77987">
+                     <VBox.margin>
+                        <Insets left="90.0" top="10.0" />
+                     </VBox.margin>
+                  </CheckBox>
+               </children>
+            </VBox>
+            <Label alignment="CENTER" prefHeight="29.0" prefWidth="139.0" style="-fx-background-color: #c77987; -fx-background-radius: 5px;" text="Login 🚪" textFill="WHITE">
+               <font>
+                  <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+         <VBox.margin>
+            <Insets left="70.0" right="70.0" />
+         </VBox.margin>
+         <effect>
+            <DropShadow>
+               <color>
+                  <Color red="0.6899999976158142" green="0.1793999969959259" blue="0.29853999614715576" opacity="0.699999988079071" />
+               </color>
+            </DropShadow>
+         </effect>
+      </VBox>
+   </children>
+</VBox>
