@@ -10,19 +10,17 @@ import javafx.stage.Stage;
 import java.io.IOException;
 import java.net.URL;
 
-public class HelloApplication extends Application {
-    // 途中で止まらないようフィールドに保持
+public class VtubeStadioPluginApp extends Application {
     private MediaPlayer bgmPlayer;
 
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("volume.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(VtubeStadioPluginApp.class.getResource("login.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("Hello!");
         stage.setScene(scene);
         stage.show();
 
-        // アプリ起動と同時にBGMを再生
         playBgm();
     }
 
@@ -33,7 +31,7 @@ public class HelloApplication extends Application {
             "mp3/yumemigogoti.mp3",
             "mp3/sweet_candy.mp3",
             "mp3/hokkorihitotoki.mp3",
-            "mp3/yumenosekai"
+            "mp3/yumenosekai.mp3"
     };
     private int bgmIndex = 0;
 

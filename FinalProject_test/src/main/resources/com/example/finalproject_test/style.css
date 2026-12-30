@@ -36,3 +36,10 @@
 .toggle-switch:hover .thumb-area {
     -fx-cursor: hand;
 }
+
+.text-field {
+    -fx-font-size: 16px;
+    -fx-text-fill: #c77987;
+    -fx-font-family: "Consolas";
+    -fx-font-weight: bold;
+}

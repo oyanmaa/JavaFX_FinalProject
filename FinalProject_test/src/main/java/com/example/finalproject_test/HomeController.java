@@ -5,7 +5,7 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.util.Duration;
 
-public class HelloController {
+public class HomeController {
     @FXML
     private Label backLabel;
 

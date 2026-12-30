@@ -13,7 +13,7 @@
 <?import javafx.scene.paint.Color?>
 <?import javafx.scene.text.Font?>
 
-<VBox prefHeight="543.0" prefWidth="560.0" spacing="20.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1">
+<VBox prefHeight="543.0" prefWidth="560.0" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject_test.LoginController">
    <children>
       <HBox alignment="CENTER" prefHeight="38.0" prefWidth="327.0" style="-fx-border-width: 0 0 2 0; -fx-background-color: #F6E8E5; -fx-border-color: #c77987;">
          <VBox.margin>
@@ -58,7 +58,7 @@
                         <Font name="Consolas Bold" size="15.0" />
                      </font>
                   </Label>
-                  <TextField prefHeight="25.0" prefWidth="211.0" style="-fx-background-color: #F6E8E5; -fx-border-color: #c77987; -fx-border-width: 0 0 2 0;">
+                  <TextField fx:id="userNameField" prefHeight="25.0" prefWidth="211.0" style="-fx-background-color: #F6E8E5; -fx-border-color: #c77987; -fx-border-width: 0 0 2 0;">
                      <VBox.margin>
                         <Insets left="90.0" right="90.0" />
                      </VBox.margin>
@@ -75,21 +75,26 @@
                         <Insets left="90.0" />
                      </VBox.margin>
                   </Label>
-                  <PasswordField style="-fx-background-color: #F6E8E5; -fx-border-color: #c77987; -fx-border-width: 0 0 2 0;">
+                  <PasswordField fx:id="passField" style="-fx-background-color: #F6E8E5; -fx-border-color: #c77987; -fx-border-width: 0 0 2 0;">
                      <VBox.margin>
                         <Insets left="90.0" right="90.0" />
                      </VBox.margin>
                   </PasswordField>
-                  <CheckBox mnemonicParsing="false" style="-fx-background-color: #F6E8E5;" text="Select Save password" textFill="#c77987">
+                  <CheckBox fx:id="saveButton" mnemonicParsing="false" style="-fx-background-color: #F6E8E5;" text="Select Save password" textFill="#c77987">
                      <VBox.margin>
                         <Insets left="90.0" top="10.0" />
                      </VBox.margin>
                   </CheckBox>
                </children>
             </VBox>
-            <Label alignment="CENTER" prefHeight="29.0" prefWidth="139.0" style="-fx-background-color: #c77987; -fx-background-radius: 5px;" text="Login 🚪" textFill="WHITE">
+            <Label fx:id="loginButton" alignment="CENTER" prefHeight="29.0" prefWidth="139.0" style="-fx-background-color: #c77987; -fx-background-radius: 5px;" text="Login 🚪" textFill="WHITE">
                <font>
                   <Font name="Consolas Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label fx:id="infoLabel" textFill="#c77987">
+               <font>
+                  <Font name="Consolas Bold" size="15.0" />
                </font>
             </Label>
          </children>
