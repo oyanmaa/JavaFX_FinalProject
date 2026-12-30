@@ -8,12 +8,11 @@
 <?import javafx.scene.text.Font?>
 <?import org.controlsfx.control.ToggleSwitch?>
 
-<VBox prefHeight="526.0" prefWidth="560.0" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject_test.HomeController">
+<VBox prefHeight="526.0" prefWidth="560.0" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject_test.AccessoriesController">
    <children>
-      <!-- ヘッダー -->
       <HBox alignment="CENTER" prefHeight="38.0" prefWidth="327.0" style="-fx-border-width: 0 0 2 0; -fx-background-color: #F6E8E5; -fx-border-color: #c77987;">
          <children>
-            <Label fx:id="userNameLabel" prefHeight="36.0" prefWidth="157.0" text="Username :" textFill="#c77987">
+            <Label fx:id="usernameLabel" prefHeight="36.0" prefWidth="157.0" text="Username :" textFill="#c77987">
                <font>
                   <Font name="Consolas Bold" size="14.0" />
                </font>
@@ -21,8 +20,8 @@
                   <Insets left="20.0" />
                </HBox.margin>
             </Label>
-            <Region prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
-            <Label fx:id="statusLabel" prefHeight="36.0" prefWidth="133.0" text="Connection Status" textFill="#c77987">
+            <Region prefHeight="36.0" prefWidth="127.0" HBox.hgrow="ALWAYS" />
+            <Label fx:id="statusLabel" alignment="CENTER_RIGHT" prefHeight="36.0" prefWidth="227.0" text="Connection Status : None" textFill="#c77987">
                <font>
                   <Font name="Consolas Bold" size="14.0" />
                </font>
@@ -139,7 +138,7 @@
                   <Insets left="100.0" right="100.0" />
                </VBox.margin>
             </HBox>
-            <Label fx:id="backLabel" alignment="CENTER" prefHeight="42.0" prefWidth="319.0" style="-fx-background-color: #ff9ca0; -fx-background-radius: 5px; -fx-cursor: hand;" text="Back" textFill="#fff6f6">
+            <Label fx:id="goBackHome" alignment="CENTER" prefHeight="42.0" prefWidth="319.0" style="-fx-background-color: #ff9ca0; -fx-background-radius: 5px; -fx-cursor: hand;" text="Back" textFill="#fff6f6">
                <font>
                   <Font name="Consolas Bold" size="20.0" />
                </font>

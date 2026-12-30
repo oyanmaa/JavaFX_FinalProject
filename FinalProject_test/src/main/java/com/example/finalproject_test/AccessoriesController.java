@@ -1,4 +1,35 @@
 package com.example.finalproject_test;
 
-public class AccessoriesController {
+import javafx.fxml.FXML;
+import javafx.scene.input.MouseButton;
+import javafx.scene.control.Label;
+
+
+public class AccessoriesController extends BaseController{
+    @FXML private Label usernameLabel;
+    @FXML private Label statusLabel;
+    @FXML private Label goBackHome;
+
+    @Override
+    protected void onVTSClientSet() {
+        if (statusLabel != null && this.vtsClient != null) {
+            statusLabel.setText("Connection Status : Connected");
+            usernameLabel.setText("Username : oyanmaa");
+        }
+    }
+
+    @FXML
+    private void initialize() {
+        initHome();
+    }
+
+    private void initHome(){
+        if (goBackHome == null) return;
+        goBackHome.setOnMouseClicked(event -> {
+            if (event.getButton() != MouseButton.PRIMARY) return;
+            clickSound();
+            clickMotion(goBackHome);
+            SceneManager.switchScene(goBackHome, SceneManager.AppScene.HOME, getVtsClient());
+        });
+    }
 }

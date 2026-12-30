@@ -15,7 +15,7 @@ public class SceneManager {
         HOME("home.fxml", "VtubeStadioPlugin - Home"),
         ACCESSORIES("accessories.fxml", "VtubeStadioPlugin - Accessories"),
         EMOTIONS("emotions.fxml", "VtubeStadioPlugin - Emotion"),
-        VOLUME("volume.fxml","VtubeStadioPlugin - Volume");
+        SETTING("setting.fxml","VtubeStadioPlugin - Setting");
 
         private final String fxmlName;
         private final String title;

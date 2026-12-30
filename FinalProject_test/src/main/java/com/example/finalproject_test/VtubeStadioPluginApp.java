@@ -20,16 +20,15 @@ public class VtubeStadioPluginApp extends Application {
         stage.setTitle("Hello!");
         stage.setScene(scene);
         stage.show();
-
         playBgm();
     }
 
     private final String[] bgmList = {
+            "mp3/sweet_candy.mp3",
             "mp3/twilight.mp3",
             "mp3/ohirusugi.mp3",
             "mp3/tokimeki.mp3",
             "mp3/yumemigogoti.mp3",
-            "mp3/sweet_candy.mp3",
             "mp3/hokkorihitotoki.mp3",
             "mp3/yumenosekai.mp3"
     };
