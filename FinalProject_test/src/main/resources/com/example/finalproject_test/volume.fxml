@@ -71,7 +71,7 @@
                         <Font name="Consolas Bold" size="22.0" />
                      </font>
                   </Label>
-                  <Slider fx:id="bgmSwitch" max="1.0" prefHeight="14.0" prefWidth="190.0" value="0.2" HBox.hgrow="ALWAYS" />
+                  <Slider max="1.0" prefHeight="14.0" prefWidth="190.0" value="0.2" HBox.hgrow="ALWAYS" />
                </children>
                <padding>
                   <Insets left="20.0" right="20.0" />
@@ -80,7 +80,7 @@
                   <Insets left="100.0" right="100.0" />
                </VBox.margin>
             </HBox>
-            <Label fx:id="backLabel" alignment="CENTER" prefHeight="42.0" prefWidth="319.0" style="-fx-background-color: #ff9ca0; -fx-background-radius: 5px; -fx-cursor: hand;" text="Back" textFill="#fff6f6">
+            <Label fx:id="backButton" alignment="CENTER" prefHeight="42.0" prefWidth="319.0" style="-fx-background-color: #ff9ca0; -fx-background-radius: 5px; -fx-cursor: hand;" text="Back" textFill="#fff6f6">
                <font>
                   <Font name="Consolas Bold" size="20.0" />
                </font>
