@@ -19,7 +19,7 @@ public class VTSClient extends WebSocketClient {
 
     @Override
     public void onOpen(ServerHandshake handshakedata) {
-        System.out.println("VTSへのWebSocket接続が開きました！");
+        System.out.println("VTSへのWebSocket接続が開きました");
         requestAuthenticationToken();
     }
 
@@ -39,7 +39,7 @@ public class VTSClient extends WebSocketClient {
             JsonObject data = json.getAsJsonObject("data");
             boolean authenticated = data.get("authenticated").getAsBoolean();
             if (authenticated) {
-                System.out.println("VTSログイン（認証）に成功しました");
+                System.out.println("VTSログインに成功しました");
             }
         }
         if ("CurrentModelResponse".equals(messageType)) {
