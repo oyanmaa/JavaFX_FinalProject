@@ -58,4 +58,18 @@ public abstract class BaseController {
         st.setAutoReverse(true);
         st.play();
     }
+    public static double bgmVolume = 0.2;
+    public static MediaPlayer bgmPlayer;
+
+    public static void setBgmVolume(double volume) {
+        System.out.println("player=" + bgmPlayer + " vol=" + bgmVolume);
+        bgmVolume = Math.max(0.0, Math.min(1.0, volume));
+        if (bgmPlayer != null) {
+            bgmPlayer.setVolume(bgmVolume);
+        }
+    }
+
+    protected static double getBgmVolume() {
+        return bgmVolume;
+    }
 }
