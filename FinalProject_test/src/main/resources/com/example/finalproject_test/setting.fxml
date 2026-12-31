@@ -45,7 +45,7 @@
          <children>
             <HBox alignment="CENTER" prefHeight="50.0" prefWidth="360.0" spacing="12.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;">
                <children>
-                  <Label prefHeight="35.0" prefWidth="363.0" text="ModelLoaded : " textFill="#c77987">
+                  <Label fx:id="loadedLabel" prefHeight="35.0" prefWidth="363.0" text="ModelLoaded : " textFill="#c77987">
                      <font>
                         <Font name="Consolas Bold" size="14.0" />
                      </font>
@@ -60,12 +60,12 @@
             </HBox>
             <HBox alignment="CENTER" prefHeight="50.0" prefWidth="360.0" spacing="12.0" style="-fx-background-color: #F6E8E5; -fx-background-radius: 5px;">
                <children>
-                  <Label prefHeight="35.0" prefWidth="371.0" text="ModelName :" textFill="#c77987">
+                  <Label fx:id="modelnameLabel" prefHeight="35.0" prefWidth="371.0" text="ModelName :" textFill="#c77987">
                      <font>
                         <Font name="Consolas Bold" size="14.0" />
                      </font>
                   </Label>
-                  <Label prefHeight="35.0" prefWidth="264.0" text="ModelID :" textFill="#c77987">
+                  <Label fx:id="modelidLabel" prefHeight="35.0" prefWidth="264.0" text="ModelID :" textFill="#c77987">
                      <font>
                         <Font name="Consolas Bold" size="14.0" />
                      </font>
@@ -106,7 +106,7 @@
                         <Font name="Consolas Bold" size="22.0" />
                      </font>
                   </Label>
-                  <Slider max="1.0" prefHeight="14.0" prefWidth="190.0" value="0.2" HBox.hgrow="ALWAYS" />
+                  <Slider fx:id="volumeSlider" max="1.0" prefHeight="14.0" prefWidth="190.0" value="0.2" HBox.hgrow="ALWAYS" />
                </children>
                <padding>
                   <Insets left="20.0" right="20.0" />

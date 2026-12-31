@@ -11,7 +11,6 @@ import java.io.IOException;
 import java.net.URL;
 
 public class VtubeStadioPluginApp extends Application {
-    private MediaPlayer bgmPlayer;
 
     @Override
     public void start(Stage stage) throws IOException {
@@ -41,18 +40,19 @@ public class VtubeStadioPluginApp extends Application {
             return;
         }
 
-        if (bgmPlayer != null) {
-            bgmPlayer.dispose();
+        if (BaseController.bgmPlayer != null) {
+            BaseController.bgmPlayer.dispose();
         }
 
         Media media = new Media(resource.toExternalForm());
-        bgmPlayer = new MediaPlayer(media);
-        bgmPlayer.setVolume(0.2);
-        bgmPlayer.setOnEndOfMedia(() -> {
+        MediaPlayer player = new MediaPlayer(media);
+        BaseController.bgmPlayer = player;
+        player.setVolume(BaseController.getBgmVolume());
+        player.setOnEndOfMedia(() -> {
             bgmIndex = (bgmIndex + 1) % bgmList.length;
             playBgm();
         });
-        bgmPlayer.play();
+        player.play();
     }
 
     public static void main(String[] args) {
